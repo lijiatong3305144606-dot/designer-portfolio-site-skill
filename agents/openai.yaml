@@ -1,0 +1,4 @@
+interface:
+  display_name: "设计师作品集网站"
+  short_description: "快速生成设计师作品集网站"
+  default_prompt: "使用 $designer-portfolio-site 根据我的 PDF、简历和作品图片，做一个完整的设计师作品集网站。"

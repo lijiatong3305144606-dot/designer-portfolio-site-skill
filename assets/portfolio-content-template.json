@@ -1,0 +1,102 @@
+{
+  "notes": {
+    "usage": "这是设计师作品集网站的内容模板。字段名保持英文，方便代码读取；字段内容可以用中文填写。",
+    "privacy": "电话、邮箱、微信、二维码、可下载简历都属于公开风险信息，发布前必须再次确认。",
+    "imageRule": "填写图片路径前，先确认文件真实存在；不要按编号猜测不存在的图片。"
+  },
+  "profile": {
+    "name": "设计师姓名",
+    "title": "Brand & Visual Designer",
+    "education": {
+      "school": "学校名称",
+      "period": "2021.09-2025.06",
+      "major": "视觉传达设计",
+      "note": "应届/在职/自由职业等补充信息"
+    },
+    "work": [
+      {
+        "company": "公司或工作室名称",
+        "role": "职位或项目角色",
+        "period": "2024.01-2024.12",
+        "description": "用一两句话说明实际负责内容，不要写空泛形容词。"
+      }
+    ],
+    "advantages": [
+      "优势 1：例如品牌全案、包装设计或项目落地经验。",
+      "优势 2：例如能从概念、视觉到交付完整推进。",
+      "优势 3：例如熟悉 AI 辅助设计但会保留人工审美判断。"
+    ],
+    "skills": ["Photoshop", "Illustrator", "AIGC"],
+    "focus": ["品牌设计", "视觉设计", "包装设计"],
+    "contact": {
+      "tel": "待确认",
+      "email": "待确认",
+      "wechat": "待确认"
+    },
+    "resume": {
+      "path": "/resume.pdf",
+      "public": false,
+      "note": "发布前确认是否允许下载。"
+    },
+    "portrait": {
+      "path": "/profile-placeholder.png",
+      "approved": false
+    },
+    "qr": {
+      "path": "/qr-placeholder.png",
+      "approved": false
+    }
+  },
+  "projects": [
+    {
+      "slug": "project-slug",
+      "title": "项目中文名",
+      "englishTitle": "Project English Title",
+      "year": "2025",
+      "category": ["Brand Design"],
+      "tags": ["关键词 1", "关键词 2"],
+      "summary": "一句话说明项目是什么、解决什么问题或展示什么能力。",
+      "detailIntro": "详情页顶部简介，控制在短段落内，帮助用户快速理解项目背景。",
+      "role": ["视觉策略", "版式设计", "落地文件整理"],
+      "tools": ["Photoshop", "Illustrator"],
+      "cardCover": "/project-covers/sample-project.jpg",
+      "heroImage": "/portfolio/sample-project-01.jpg",
+      "gallery": [
+        "/portfolio/sample-project-01.jpg",
+        "/portfolio/sample-project-02.jpg"
+      ],
+      "sections": [
+        {
+          "title": "项目概览",
+          "englishTitle": "Overview",
+          "body": "说明项目背景和目标。"
+        },
+        {
+          "title": "设计挑战",
+          "englishTitle": "Challenge",
+          "body": "说明主要限制、难点或需要平衡的问题。"
+        },
+        {
+          "title": "设计策略",
+          "englishTitle": "Strategy",
+          "body": "说明视觉方向和关键判断。"
+        },
+        {
+          "title": "视觉系统",
+          "englishTitle": "Visual System",
+          "body": "说明色彩、图形、字体、版式或材质逻辑。"
+        },
+        {
+          "title": "最终产出",
+          "englishTitle": "Final Outputs",
+          "body": "说明最终交付物。"
+        },
+        {
+          "title": "项目价值",
+          "englishTitle": "Value",
+          "body": "说明这个项目能体现的能力或价值。"
+        }
+      ]
+    }
+  ]
+}
