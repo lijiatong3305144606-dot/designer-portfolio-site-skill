@@ -1,27 +1,27 @@
 # 设计师作品集网站 Skill
 
-这是一个用于 Codex 的中文 skill，帮助从作品集 PDF、简历、项目说明和图片素材出发，快速规划并搭建设计师作品集网站。
+这是一个用于 Codex 的中文 skill，帮助把作品集 PDF、简历、项目说明和图片素材，整理成成品级设计师作品集网站。
 
-它不是一个完整的网站源码模板，而是一套可复用的工作流、内容模板、避坑清单和素材检查脚本。
+它不是完整网站源码模板，而是一套可复用的建站工作流：输入审计、内容整理、页面结构、视觉方向、项目详情大图流、交互路由、素材检查和发布前隐私验收。
 
 ## 适合场景
 
 - 设计师个人网站
 - 求职作品集网站
 - PDF 作品集转网页
-- 品牌 / 视觉设计项目展示页
+- 品牌 / 视觉 / 包装 / 海报作品展示
+- AIGC 辅助视觉探索作品集
 - Behance 式项目详情大图流
-- 作品集发布前的素材和隐私检查
 
 ## 安装方式
 
-把整个文件夹复制到 Codex skills 目录：
+把整个仓库复制到 Codex skills 目录：
 
 ```bash
 cp -R designer-portfolio-site-skill ~/.codex/skills/designer-portfolio-site
 ```
 
-如果目标目录已经存在，请先手动确认是否要覆盖，避免丢失本地修改。
+如果目标目录已经存在，请先确认是否要覆盖本地修改。
 
 ## 使用方式
 
@@ -31,15 +31,23 @@ cp -R designer-portfolio-site-skill ~/.codex/skills/designer-portfolio-site
 使用 $designer-portfolio-site 根据我的 PDF、简历和作品图片，做一个完整的设计师作品集网站。
 ```
 
-也可以用更具体的说法：
+也可以更具体：
 
 ```text
-使用 $designer-portfolio-site 帮我把这个设计师作品集 PDF 改造成一个可本地预览的网站。
+使用 $designer-portfolio-site 帮我把这个设计师作品集 PDF 改造成一个可本地预览的网站，并检查发布前隐私风险。
 ```
 
-## 素材检查脚本
+## 推荐工作流
 
-脚本用于检查内容 JSON 中引用的图片、简历、头像、二维码等路径是否存在，并提醒公开信息风险。
+1. 先按 `references/01-input-audit.md` 列出真实素材和现有代码结构。
+2. 用 `assets/portfolio-content-template.json` 整理内容。
+3. 参考 `references/02-site-structure.md` 和 `references/04-visual-direction.md` 建立页面结构和气质。
+4. 按 `references/05-asset-workflow.md` 区分首页图、封面图、详情图、头像、二维码和简历。
+5. 按 `references/06-project-detail-flow.md` 做项目详情连续大图流。
+6. 按 `references/07-interaction-routing.md` 处理锚点、弹窗和返回位置。
+7. 运行检查脚本并按 `references/08-qa-release.md` 验收。
+
+## 素材检查脚本
 
 ```bash
 python3 scripts/audit_portfolio_assets.py <项目目录> <内容JSON>
@@ -51,28 +59,33 @@ python3 scripts/audit_portfolio_assets.py <项目目录> <内容JSON>
 python3 scripts/audit_portfolio_assets.py ./my-portfolio ./content.json
 ```
 
-脚本只做检查，不会修改项目文件。
+脚本只做检查，不会修改项目文件。它会提示缺图、重复 slug、空 gallery、公开简历/二维码、未确认联系方式、疑似真实手机号/邮箱/密钥和本机路径。
 
 ## 目录结构
 
 ```text
 designer-portfolio-site-skill/
 ├── SKILL.md
-├── agents/
-│   └── openai.yaml
+├── agents/openai.yaml
 ├── assets/
-│   └── portfolio-content-template.json
+│   ├── portfolio-content-template.json
+│   └── sample-portfolio-content.json
 ├── references/
-│   ├── build-playbook.md
-│   ├── content-schema.md
-│   └── gotchas-checklist.md
-└── scripts/
-    └── audit_portfolio_assets.py
+│   ├── 01-input-audit.md
+│   ├── 02-site-structure.md
+│   ├── 03-content-system.md
+│   ├── 04-visual-direction.md
+│   ├── 05-asset-workflow.md
+│   ├── 06-project-detail-flow.md
+│   ├── 07-interaction-routing.md
+│   ├── 08-qa-release.md
+│   └── project-lessons.md
+└── scripts/audit_portfolio_assets.py
 ```
 
 ## 隐私和版权提醒
 
-开源仓库是公开内容。不要把以下内容提交到仓库：
+不要把以下内容提交到公开仓库：
 
 - 真实手机号、邮箱、微信、二维码
 - 身份证、银行卡、密码、密钥、令牌
@@ -80,7 +93,7 @@ designer-portfolio-site-skill/
 - 真实简历 PDF、合同、报价单
 - 本机绝对路径或公司内部路径
 
-如果需要公开示例，请使用虚构内容和占位素材。
+公开示例请使用虚构内容和占位素材。
 
 ## License
 

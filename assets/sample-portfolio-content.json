@@ -1,0 +1,200 @@
+{
+  "notes": {
+    "usage": "这是虚构示例，用于演示字段填写方式，不包含真实个人信息或真实作品素材。",
+    "privacy": "示例联系方式和图片路径均为占位内容。",
+    "imageRule": "实际项目中必须先确认文件存在，再填写路径。"
+  },
+  "site": {
+    "name": "Lina Studio Portfolio",
+    "description": "品牌与视觉设计师求职作品集。",
+    "audience": ["招聘方", "品牌设计负责人", "潜在合作方"],
+    "positioning": ["Brand Design", "Visual Design", "Packaging"],
+    "heroStyle": {
+      "mood": "暗色、纸张纹理、低调光影、杂志感",
+      "avoid": ["不使用 PDF 封面", "不直接铺项目图", "不放人物脸"],
+      "asset": "/hero-atmosphere.png"
+    }
+  },
+  "assetVersion": "v=20260604",
+  "privacy": {
+    "contactApproved": false,
+    "resumeDownloadApproved": false,
+    "qrApproved": false,
+    "publicReleaseApproved": false,
+    "notes": "示例默认不公开联系方式、二维码和简历下载。"
+  },
+  "profile": {
+    "name": "Lina Studio",
+    "title": "Brand & Visual Designer",
+    "portrait": {
+      "path": "/profile-placeholder.png",
+      "approved": false
+    },
+    "qr": {
+      "path": "/qr-placeholder.png",
+      "approved": false
+    },
+    "resume": {
+      "path": "/resume-placeholder.pdf",
+      "public": false,
+      "downloadName": "lina-studio-resume.pdf"
+    },
+    "education": {
+      "school": "Example Art University",
+      "period": "2021.09-2025.06",
+      "major": "Visual Communication Design",
+      "note": "Graduate Portfolio"
+    },
+    "work": [
+      {
+        "company": "Example Design Studio",
+        "role": "Design Intern",
+        "period": "2024.03-2024.09",
+        "description": "参与品牌视觉、包装延展和社交媒体物料设计，负责方案整理与视觉落地。"
+      }
+    ],
+    "advantages": [
+      "具备品牌视觉和包装项目的系统化整理能力。",
+      "能够把概念、图形、色彩和应用场景组织成完整展示路径。",
+      "熟悉 AIGC 辅助视觉探索，并保留人工筛选、后期和版式判断。"
+    ],
+    "skills": ["Photoshop", "Illustrator", "Cinema 4D", "AIGC"],
+    "focus": ["品牌设计", "包装设计", "海报设计"],
+    "contact": {
+      "tel": "待确认",
+      "email": "待确认",
+      "wechat": "待确认"
+    }
+  },
+  "projectImageSets": [
+    {
+      "projectSlug": "noir-coffee-brand",
+      "directory": "/portfolio/noir-coffee/",
+      "prefix": "noir-coffee",
+      "start": 1,
+      "end": 6,
+      "coverIndex": 1,
+      "heroIndex": 1,
+      "missing": [],
+      "notes": "虚构示例路径，不代表真实文件。"
+    },
+    {
+      "projectSlug": "flora-poster-system",
+      "directory": "/portfolio/flora-poster/",
+      "prefix": "flora-poster",
+      "start": 1,
+      "end": 4,
+      "coverIndex": 2,
+      "heroIndex": 1,
+      "missing": [],
+      "notes": "虚构示例路径，不代表真实文件。"
+    }
+  ],
+  "projects": [
+    {
+      "slug": "noir-coffee-brand",
+      "title": "Noir Coffee 品牌视觉设计",
+      "englishTitle": "Noir Coffee Brand Identity",
+      "year": "2025",
+      "category": ["Brand Design", "Packaging Design"],
+      "tags": ["咖啡", "品牌识别", "包装", "深色调"],
+      "summary": "围绕精品咖啡品牌建立深色、克制、具有手工质感的视觉系统。",
+      "detailIntro": "项目以城市精品咖啡店为对象，将深色纸张、压印质感和简洁图形结合，建立适合门店、包装和社交传播的品牌视觉系统。",
+      "role": ["品牌定位", "标志设计", "包装延展", "视觉规范"],
+      "tools": ["Illustrator", "Photoshop"],
+      "cover": "/portfolio/noir-coffee/noir-coffee-01.jpg",
+      "featuredCover": "/portfolio/noir-coffee/noir-coffee-01.jpg",
+      "cardCover": "/project-covers/noir-coffee.jpg",
+      "heroImage": "/portfolio/noir-coffee/noir-coffee-01.jpg",
+      "gallery": [
+        "/portfolio/noir-coffee/noir-coffee-01.jpg",
+        "/portfolio/noir-coffee/noir-coffee-02.jpg",
+        "/portfolio/noir-coffee/noir-coffee-03.jpg"
+      ],
+      "sections": [
+        {
+          "title": "项目概览",
+          "englishTitle": "Overview",
+          "body": "为精品咖啡品牌建立统一视觉识别和包装展示体系。"
+        },
+        {
+          "title": "设计挑战",
+          "englishTitle": "Challenge",
+          "body": "需要在高级感、日常消费感和可落地物料之间取得平衡。"
+        },
+        {
+          "title": "设计策略",
+          "englishTitle": "Strategy",
+          "body": "以深色纸张质感、留白和压印感图形建立品牌记忆点。"
+        },
+        {
+          "title": "视觉系统",
+          "englishTitle": "Visual System",
+          "body": "系统包含标志、标准色、包装、贴纸、杯套和社交图形。"
+        },
+        {
+          "title": "最终产出",
+          "englishTitle": "Final Outputs",
+          "body": "完成品牌识别、包装方向和核心应用展示。"
+        },
+        {
+          "title": "项目价值",
+          "englishTitle": "Value",
+          "body": "展示了从概念到应用落地的品牌系统组织能力。"
+        }
+      ]
+    },
+    {
+      "slug": "flora-poster-system",
+      "title": "Flora 展览海报视觉",
+      "englishTitle": "Flora Exhibition Poster System",
+      "year": "2025",
+      "category": ["Poster Design", "AIGC"],
+      "tags": ["展览", "海报", "AIGC", "植物"],
+      "summary": "以植物与异化形态为线索，探索 AIGC 辅助的展览视觉方向。",
+      "detailIntro": "项目先梳理展览关键词，再使用 AIGC 进行视觉探索，最后通过人工筛选、后期处理和版式整合形成海报系统。",
+      "role": ["概念提炼", "AIGC 探索", "人工筛选", "海报版式"],
+      "tools": ["Midjourney", "Photoshop"],
+      "cover": "/portfolio/flora-poster/flora-poster-01.jpg",
+      "featuredCover": "/portfolio/flora-poster/flora-poster-01.jpg",
+      "cardCover": "/project-covers/flora-poster.jpg",
+      "heroImage": "/portfolio/flora-poster/flora-poster-01.jpg",
+      "gallery": [
+        "/portfolio/flora-poster/flora-poster-01.jpg",
+        "/portfolio/flora-poster/flora-poster-02.jpg"
+      ],
+      "sections": [
+        {
+          "title": "项目概览",
+          "englishTitle": "Overview",
+          "body": "围绕展览主题建立植物、空间和异化形态的视觉方向。"
+        },
+        {
+          "title": "设计挑战",
+          "englishTitle": "Challenge",
+          "body": "避免 AIGC 图像停留在单张效果，需要通过设计判断服务主题。"
+        },
+        {
+          "title": "设计策略",
+          "englishTitle": "Strategy",
+          "body": "先建立关键词，再生成探索，最后人工筛选并完成版式控制。"
+        },
+        {
+          "title": "视觉系统",
+          "englishTitle": "Visual System",
+          "body": "以植物、暗色空间、奇幻形态和克制文字构成海报系统。"
+        },
+        {
+          "title": "最终产出",
+          "englishTitle": "Final Outputs",
+          "body": "完成主视觉海报和延展画面。"
+        },
+        {
+          "title": "项目价值",
+          "englishTitle": "Value",
+          "body": "展示了 AI 生成与人工审美判断结合的工作方式。"
+        }
+      ]
+    }
+  ]
+}

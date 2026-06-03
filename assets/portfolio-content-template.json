@@ -4,14 +4,46 @@
     "privacy": "电话、邮箱、微信、二维码、可下载简历都属于公开风险信息，发布前必须再次确认。",
     "imageRule": "填写图片路径前，先确认文件真实存在；不要按编号猜测不存在的图片。"
   },
+  "site": {
+    "name": "设计师作品集网站",
+    "description": "用于展示品牌、视觉、包装、海报、AIGC 等方向的求职型作品集。",
+    "audience": ["招聘方", "设计负责人", "潜在合作方"],
+    "positioning": ["Brand Design", "Visual Design", "Portfolio"],
+    "heroStyle": {
+      "mood": "强氛围、杂志感、作品集气质",
+      "avoid": ["不要默认用 PDF 封面", "不要直接堆项目图", "不要在图片里生成文字"],
+      "asset": "/hero-atmosphere.png"
+    }
+  },
+  "assetVersion": "v=YYYYMMDD",
+  "privacy": {
+    "contactApproved": false,
+    "resumeDownloadApproved": false,
+    "qrApproved": false,
+    "publicReleaseApproved": false,
+    "notes": "公开发布前必须让用户确认联系方式、二维码、简历 PDF 和项目素材是否可公开。"
+  },
   "profile": {
     "name": "设计师姓名",
     "title": "Brand & Visual Designer",
+    "portrait": {
+      "path": "/profile-placeholder.png",
+      "approved": false
+    },
+    "qr": {
+      "path": "/qr-placeholder.png",
+      "approved": false
+    },
+    "resume": {
+      "path": "/resume.pdf",
+      "public": false,
+      "downloadName": "designer-resume.pdf"
+    },
     "education": {
       "school": "学校名称",
       "period": "2021.09-2025.06",
       "major": "视觉传达设计",
-      "note": "应届/在职/自由职业等补充信息"
+      "note": "待补充"
     },
     "work": [
       {
@@ -22,9 +54,9 @@
       }
     ],
     "advantages": [
-      "优势 1：例如品牌全案、包装设计或项目落地经验。",
-      "优势 2：例如能从概念、视觉到交付完整推进。",
-      "优势 3：例如熟悉 AI 辅助设计但会保留人工审美判断。"
+      "优势 1：说明一个真实能力，例如品牌全案或项目落地经验。",
+      "优势 2：说明从概念、视觉到交付的推进能力。",
+      "优势 3：说明工具能力或跨媒介经验。"
     ],
     "skills": ["Photoshop", "Illustrator", "AIGC"],
     "focus": ["品牌设计", "视觉设计", "包装设计"],
@@ -32,21 +64,21 @@
       "tel": "待确认",
       "email": "待确认",
       "wechat": "待确认"
-    },
-    "resume": {
-      "path": "/resume.pdf",
-      "public": false,
-      "note": "发布前确认是否允许下载。"
-    },
-    "portrait": {
-      "path": "/profile-placeholder.png",
-      "approved": false
-    },
-    "qr": {
-      "path": "/qr-placeholder.png",
-      "approved": false
     }
   },
+  "projectImageSets": [
+    {
+      "projectSlug": "project-slug",
+      "directory": "/portfolio/sample-project/",
+      "prefix": "sample-project",
+      "start": 1,
+      "end": 6,
+      "coverIndex": 1,
+      "heroIndex": 1,
+      "missing": [],
+      "notes": "记录图片编号范围前，必须先确认文件真实存在。"
+    }
+  ],
   "projects": [
     {
       "slug": "project-slug",
@@ -59,11 +91,13 @@
       "detailIntro": "详情页顶部简介，控制在短段落内，帮助用户快速理解项目背景。",
       "role": ["视觉策略", "版式设计", "落地文件整理"],
       "tools": ["Photoshop", "Illustrator"],
+      "cover": "/portfolio/sample-project/sample-project-01.jpg",
+      "featuredCover": "/portfolio/sample-project/sample-project-01.jpg",
       "cardCover": "/project-covers/sample-project.jpg",
-      "heroImage": "/portfolio/sample-project-01.jpg",
+      "heroImage": "/portfolio/sample-project/sample-project-01.jpg",
       "gallery": [
-        "/portfolio/sample-project-01.jpg",
-        "/portfolio/sample-project-02.jpg"
+        "/portfolio/sample-project/sample-project-01.jpg",
+        "/portfolio/sample-project/sample-project-02.jpg"
       ],
       "sections": [
         {
